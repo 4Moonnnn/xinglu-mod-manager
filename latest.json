@@ -1,20 +1,38 @@
 {
-  "version": "202611281552",
-  "date": "202611281552",
+  "version": "202611291923",
+  "date": "202611291923",
   "changes": [
-    "【优化】更新后不再自动弹出「更新说明」，更新内容统一在「有新版本」提醒中查看；历史记录可在「设置 → 常规 → 查看更新记录」查看。"
+    "【修复】用「立即更新」更新后，关掉窗口再双击「启动.bat」打不开管理器（提示「管理器已在启动或运行」）。现在会直接打开已在运行的管理器；页面全部关闭后，后台程序自动退出。",
+    "【优化】更新提醒「以后再说」的倒计时改为「5s」样式，文字居中，倒计时结束后按钮宽度不变。",
+    "【优化】「设置 → 数据」中的「按新规则整理」移至页面最上方，单独列为「整理」一栏，并附简要说明。",
+    "【修复】「导入非 Nexus Mod」时点到窗口外面会直接关闭，已拖入的 Mod 需要重新拖入。现在还有未导入的 Mod 时，点「×」「取消」或按 Esc 会先确认。",
+    "【优化】「设置 → 翻译」中谷歌翻译的说明改为「免费，但需要 VPN 才能正常使用」。",
+    "【优化】所有窗口统一为点「×」或按 Esc 关闭，点窗口外面不再关闭，避免误点丢失已填写的内容（看大图除外）。",
+    "【新增】打开管理器时弹出一次「翻译说明」，介绍微软翻译、谷歌翻译（需要 VPN）和 AI 翻译的区别，以及翻译失败后的重试方法；「知道了」需等待 5 秒，确认后不再弹出。",
+    "【优化】「导入非 Nexus Mod」每行右侧的「×」改小、改淡，并与名字输入框对齐。",
+    "【优化】非 Nexus Mod 的「换封面」窗口增加提示：可以直接使用 Ctrl+V 粘贴复制的图像。",
+    "【新增】「管理 → 作者主页」：收藏常看的 Naver 等论坛作者主页，可添加、编辑、删除，点「打开主页」直接访问。",
+    "【优化】点「启动游戏」时检查 SMAPI 版本：有新版本时提醒一次；有 Mod 要求更新的 SMAPI 时，会列出这些 Mod，并提供「去更新 SMAPI」。",
+    "【新增】星露助手回答里的按钮名可以直接点：自动打开对应的菜单或设置页，并标出按钮位置。",
+    "【优化】「导入非 Nexus Mod」中的「存好后直接装到游戏里」改为默认不勾选。",
+    "【新增】本地库中有文件、尚未安装的非 Nexus Mod，卡片右下角显示「安装」按钮，可直接装到游戏里。",
+    "【新增】详情页「＋ 添加分类」最上方显示最近用过的 5 个分类，可直接选择。",
+    "【优化】「改中文名」中的「同时更改 GMCM 内 Mod 名称」改为默认不勾选。",
+    "【优化】「换封面」可以一次选择多张本地图片；自己上传的图片全部保留，不再被新上传的封面替换。",
+    "【优化】「导入非 Nexus Mod」不再自动填写 Naver 链接，由用户填写尾号或链接，管理器自动补全。",
+    "【优化】本地版本低于 Nexus 页面版本的 Mod 现在列入「有更新」。管理器无法确定对应的下载文件时，点「更新」会弹出文件列表供选择；更新一次后即可自动判断。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 623499,
-    "sha256": "191e47beb6a3b52e9ce1236437f4cca29714004f59bcbda767b53c090b0d5ae0",
+    "size": 631909,
+    "sha256": "a3aaa86073a7cc679e53a6eda3cfea5eedfef72b73fc1d1fe9c71dc93fdcf70c",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202611281552.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611281552.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202611281552.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611281552.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202611281552.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202611291923.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611291923.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202611291923.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611291923.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202611291923.zip"
     ]
   }
 }
