@@ -1,23 +1,23 @@
 {
-  "version": "202611292326",
-  "date": "202611292326",
+  "version": "202611300937",
+  "date": "202611300937",
   "changes": [
-    "【修复】停用的 Mod 组件不再触发 SMAPI 最低版本提醒。",
-    "【修复】日志分析明确识别空文件和无效日志，不再误读本机日志。",
-    "【修复】未配置 AI Key 时，启动自动清理历史缺 Key 错误，保留其他错误。",
-    "【优化】区分确认更新与可能有更新，未确认下载分支的 Mod 可在待核查中查看。"
+    "【修复】「翻译说明」中「知道了」倒计时结束后文字未居中。",
+    "【优化】本地版本低于 Nexus 页面版本的 Mod 列入「有更新」。管理器无法确定对应的下载文件时，点「更新」会弹出文件列表供选择；更新一次后即可自动判断。",
+    "【修复】切换 Mod 或弹窗时，旧文件列表、封面和其他请求不再覆盖或关闭新弹窗。",
+    "【修复】下载按钮提交时防止重复点击及重复提交。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 632640,
-    "sha256": "43c283fd8191e837ca34d00923fb84240682a1c25393778f06bc6de795ee4692",
+    "size": 634817,
+    "sha256": "a157dea0a8bfe83a35f1be0205b35573a11112e049a56844e36b257356e1242d",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202611292326.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611292326.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202611292326.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611292326.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202611292326.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202611300937.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611300937.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202611300937.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611300937.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202611300937.zip"
     ]
   }
 }
