@@ -1,23 +1,25 @@
 {
-  "version": "202611300937",
-  "date": "202611300937",
+  "version": "202612031222",
+  "date": "202612031222",
   "changes": [
-    "【修复】「翻译说明」中「知道了」倒计时结束后文字未居中。",
-    "【优化】本地版本低于 Nexus 页面版本的 Mod 列入「有更新」。管理器无法确定对应的下载文件时，点「更新」会弹出文件列表供选择；更新一次后即可自动判断。",
-    "【修复】切换 Mod 或弹窗时，旧文件列表、封面和其他请求不再覆盖或关闭新弹窗。",
-    "【修复】下载按钮提交时防止重复点击及重复提交。"
+    "【修复】Nexus 下载窗口卡在安全验证、被关闭后，Mod 不在任何状态中，只能搜索找到。现在关闭下载窗口后，Mod 会立即放回「未下载」，可重新点击「下载安装」。",
+    "【修复】填好 Nexus API Key 后，之前因未填 Key 而出错的 Mod 会自动重新处理，不再停留在「需处理」。",
+    "【修复】「Nexus 上未追踪」提示被其他窗口挡住时，相关 Mod 以后不再提示的问题。",
+    "【修复】导入非 Nexus Mod 或手动添加的记录没有分类，现在默认归入「其他」。",
+    "【优化】作者主页中 Nexus 链接显示为「Nexus」；「有更新」提示文字调整。",
+    "【优化】统一弹窗尺寸；从「前置」「汉化结果」打开 Mod 详情后，关闭详情即返回原窗口；「前置」三个标签切换时窗口大小不变；「找同类」缺少 Key 时在窗口内提示，点「去设置」前往设置。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 634817,
-    "sha256": "a157dea0a8bfe83a35f1be0205b35573a11112e049a56844e36b257356e1242d",
+    "size": 636686,
+    "sha256": "ccf313d9a2c1733592631799282ba5aeb952a8a1dac1fdd587afa8964f63dcd2",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202611300937.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611300937.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202611300937.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202611300937.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202611300937.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612031222.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612031222.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612031222.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612031222.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612031222.zip"
     ]
   }
 }
