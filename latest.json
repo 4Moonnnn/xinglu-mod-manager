@@ -1,25 +1,24 @@
 {
-  "version": "202612031222",
-  "date": "202612031222",
+  "version": "202612092300",
+  "date": "202612092300",
   "changes": [
-    "【修复】Nexus 下载窗口卡在安全验证、被关闭后，Mod 不在任何状态中，只能搜索找到。现在关闭下载窗口后，Mod 会立即放回「未下载」，可重新点击「下载安装」。",
-    "【修复】填好 Nexus API Key 后，之前因未填 Key 而出错的 Mod 会自动重新处理，不再停留在「需处理」。",
-    "【修复】「Nexus 上未追踪」提示被其他窗口挡住时，相关 Mod 以后不再提示的问题。",
-    "【修复】导入非 Nexus Mod 或手动添加的记录没有分类，现在默认归入「其他」。",
-    "【优化】作者主页中 Nexus 链接显示为「Nexus」；「有更新」提示文字调整。",
-    "【优化】统一弹窗尺寸；从「前置」「汉化结果」打开 Mod 详情后，关闭详情即返回原窗口；「前置」三个标签切换时窗口大小不变；「找同类」缺少 Key 时在窗口内提示，点「去设置」前往设置。"
+    "【新增】Siki-stardew wiki（侧边栏「启动游戏」下方）：根据已安装的 Mod 查询人物、物品、作物、鱼、料理、家具、衣帽、地点、建筑、动物、怪物、任务和事件，可查看生日、送礼喜好、行程、获取方式、用途、售价等，并注明内容来自原版还是哪个 Mod。资料在本地读取。",
+    "【新增】Siki 搜索框内的「AI」按钮：使用设置中填写的 AI，根据 Siki 中的资料回答问题。",
+    "【新增】Content Patcher 类 Mod 的详情页「内容」中新增「在 Siki 里查看」，可查看该 Mod 新增的内容。",
+    "【优化】Siki 在管理器启动后于后台准备；Mod 和游戏文件未发生变化时，直接使用上次整理的资料。",
+    "【优化】侧边栏分类：单击大分类即选中，双击收起或展开子分类。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 636686,
-    "sha256": "ccf313d9a2c1733592631799282ba5aeb952a8a1dac1fdd587afa8964f63dcd2",
+    "size": 1098398,
+    "sha256": "119b4bae7f8a6a85f8a6b30e90b8da981042853b45fa4b863d39868661613cd2",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612031222.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612031222.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612031222.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612031222.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612031222.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612092300.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612092300.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612092300.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612092300.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612092300.zip"
     ]
   }
 }
