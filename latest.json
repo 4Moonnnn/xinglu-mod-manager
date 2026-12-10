@@ -1,24 +1,21 @@
 {
-  "version": "202612100023",
-  "date": "202612100023",
+  "version": "202612110000",
+  "date": "202612110000",
   "changes": [
-    "【新增】Siki-stardew wiki（侧边栏「启动游戏」下方）：根据已安装的 Mod 查询人物、物品、作物、鱼、料理、家具、衣帽、地点、建筑、动物、怪物、任务和事件，可查看生日、送礼喜好、行程、获取方式、用途、售价等，并注明内容来自原版还是哪个 Mod。资料在本地读取。",
-    "【新增】Siki 搜索框内的「AI」按钮：使用设置中填写的 AI，根据 Siki 中的资料回答问题。",
-    "【新增】Content Patcher 类 Mod 的详情页「内容」中新增「在 Siki 里查看」，可查看该 Mod 新增的内容。",
-    "【优化】Siki 在管理器启动后于后台准备；Mod 和游戏文件未发生变化时，直接使用上次整理的资料。",
-    "【优化】侧边栏分类：单击大分类即选中，双击收起或展开子分类。"
+    "【优化】未匹配到 Nexus 来源的本地 Mod 列入「需处理」，可点击「匹配 Nexus 来源」处理。",
+    "【优化】SMAPI 自带的 ConsoleCommands 和 SaveBackup 默认忽略。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1135243,
-    "sha256": "db6a75faa3b42945f5b169a7d300d35ef031d52c44369be1aee966e1f39acdd7",
+    "size": 1140794,
+    "sha256": "bfb18b023d05131b2ed1fd6d5e251193ef159d519660900819e8e0595c9b563e",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612100023.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612100023.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612100023.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612100023.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612100023.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110000.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110000.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110000.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110000.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110000.zip"
     ]
   }
 }
