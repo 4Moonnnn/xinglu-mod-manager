@@ -1,22 +1,21 @@
 {
-  "version": "202612110041",
-  "date": "202612110041",
+  "version": "202612110124",
+  "date": "202612110124",
   "changes": [
-    "【优化】微软翻译连接超时时，自动尝试其他线路。",
-    "【优化】网络错误提示注明是哪项服务连接失败（Nexus、微软翻译、谷歌翻译）。",
-    "【优化】「测试连接」同时检测 Nexus、微软翻译、谷歌翻译，方便查看是哪一项连不上。"
+    "【优化】SMAPI 自带的 ConsoleCommands、SaveBackup 不再显示在管理器中。",
+    "【优化】翻译「没及时回应就按顺序换下一个」默认开启（自己改过设置的保持不变）。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1140762,
-    "sha256": "59403732002f8c4a803ed0fc24afb2d1cccccd74f8ef3591fb1d964748b4e1fa",
+    "size": 1140697,
+    "sha256": "e3ca2dc4b29a4cfa6e5b561b63d33ee6125480ea544dde9878cd9e681c3cb7a9",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110041.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110041.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110041.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110041.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110041.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110124.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110124.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110124.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110124.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110124.zip"
     ]
   }
 }
