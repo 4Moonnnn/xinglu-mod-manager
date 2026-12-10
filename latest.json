@@ -1,20 +1,22 @@
 {
-  "version": "202612110019",
-  "date": "202612110019",
+  "version": "202612110041",
+  "date": "202612110041",
   "changes": [
-    "【修复】Nexus 下载窗口改为用系统默认浏览器打开（Chrome 或 Edge），沿用浏览器中的登录状态，避免在未登录的浏览器中卡在人机验证。"
+    "【优化】微软翻译连接超时时，自动尝试其他线路。",
+    "【优化】网络错误提示注明是哪项服务连接失败（Nexus、微软翻译、谷歌翻译）。",
+    "【优化】「测试连接」同时检测 Nexus、微软翻译、谷歌翻译，方便查看是哪一项连不上。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1140294,
-    "sha256": "0cabce945eaa25b01fdc0531ec163a583ce6768ee3b1c1e9722fdb5bae5ff5c4",
+    "size": 1140762,
+    "sha256": "59403732002f8c4a803ed0fc24afb2d1cccccd74f8ef3591fb1d964748b4e1fa",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110019.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110019.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110019.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110019.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110019.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110041.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110041.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110041.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110041.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110041.zip"
     ]
   }
 }
