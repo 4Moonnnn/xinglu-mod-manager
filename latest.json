@@ -1,21 +1,20 @@
 {
-  "version": "202612110000",
-  "date": "202612110000",
+  "version": "202612110019",
+  "date": "202612110019",
   "changes": [
-    "【优化】未匹配到 Nexus 来源的本地 Mod 列入「需处理」，可点击「匹配 Nexus 来源」处理。",
-    "【优化】SMAPI 自带的 ConsoleCommands 和 SaveBackup 默认忽略。"
+    "【修复】Nexus 下载窗口改为用系统默认浏览器打开（Chrome 或 Edge），沿用浏览器中的登录状态，避免在未登录的浏览器中卡在人机验证。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1140794,
-    "sha256": "bfb18b023d05131b2ed1fd6d5e251193ef159d519660900819e8e0595c9b563e",
+    "size": 1140294,
+    "sha256": "0cabce945eaa25b01fdc0531ec163a583ce6768ee3b1c1e9722fdb5bae5ff5c4",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110000.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110000.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110000.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110000.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110000.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110019.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110019.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110019.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110019.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110019.zip"
     ]
   }
 }
