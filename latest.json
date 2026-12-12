@@ -1,27 +1,20 @@
 {
-  "version": "202612130339",
-  "date": "202612130339",
+  "version": "202612130405",
+  "date": "202612130405",
   "changes": [
-    "【修复】Mod 所在的外层文件夹名以「.」开头时无法启用（常见于从其他管理器迁移的 Mod）。",
-    "【优化】在分类中搜索时，提示其他分类中的匹配结果。",
-    "【优化】搜索记录改为浅色标签样式，新增「全部清空」。",
-    "【优化】进游戏后不再自动弹出出错提示，出错的 Mod 仍在卡片上标记「上次出错」。",
-    "【新增】游戏 Mods 文件夹中名为「%Test%」的文件夹，其中的 Mod 不被管理器识别，游戏照常加载。",
-    "【优化】「识别大型 Mod」窗口简化：分类文件夹点击进入，大型 Mod 文件夹点击「识别」，不再列出单个 Mod。",
-    "【优化】「界面大小」新增 50%、75%，范围调整为 50%–175%。",
-    "【修复】作者在 Nexus 更新版本号但未修改 manifest 时，通过管理器更新后仍提示有更新。"
+    "【优化】在分类中搜索时，其他分类的匹配结果直接显示在当前结果下方。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1143622,
-    "sha256": "203fe6fb8dc18cd9201615fbdf97f513094f701d8ac9cb85dcfad03ef7643bed",
+    "size": 1143390,
+    "sha256": "cc8b8d4eee3fd00cab1845b8b30a29717713a05efd6695cfbc69b32213700a2e",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612130339.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130339.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612130339.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130339.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612130339.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612130405.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130405.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612130405.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130405.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612130405.zip"
     ]
   }
 }
