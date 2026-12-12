@@ -1,21 +1,22 @@
 {
-  "version": "202612110124",
-  "date": "202612110124",
+  "version": "202612120820",
+  "date": "202612120820",
   "changes": [
-    "【优化】SMAPI 自带的 ConsoleCommands、SaveBackup 不再显示在管理器中。",
-    "【优化】翻译「没及时回应就按顺序换下一个」默认开启（自己改过设置的保持不变）。"
+    "【优化】Mod 详情页顶部按钮改为图标，鼠标悬停显示说明。",
+    "【优化】界面提示文字统一为书面表达。",
+    "【优化】免费账号「全部更新」：点击「Slow download」后立即打开下一个，下载和安装在后台进行；失败的项目自动排到最后重试一次。"
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1140697,
-    "sha256": "e3ca2dc4b29a4cfa6e5b561b63d33ee6125480ea544dde9878cd9e681c3cb7a9",
+    "size": 1141887,
+    "sha256": "ceae98b5bc2374f1e6d9759a8cc9f5699e98be08a84ad03ca70eb89efddf4095",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612110124.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110124.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612110124.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612110124.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612110124.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612120820.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612120820.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612120820.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612120820.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612120820.zip"
     ]
   }
 }
