@@ -1,20 +1,64 @@
 {
-  "version": "202612130405",
-  "date": "202612130405",
+  "version": "202612130758",
+  "date": "202612130758",
   "changes": [
-    "【优化】在分类中搜索时，其他分类的匹配结果直接显示在当前结果下方。"
+    "【新增】「识别大型 Mod」支持搜索文件夹名，在整个 Mods 文件夹中查找。",
+    "【新增】「复制问题信息」：在「反馈」窗口或「设置 → 数据」中一键复制版本、出错的 Mod 和最近报错，便于反馈问题。",
+    "【优化】「识别大型 Mod」不再对只含一个 Mod 的文件夹显示「识别」；UniqueID 重复时列出具体文件夹。",
+    "【优化】「识别大型 Mod」合并非 Nexus Mod 时，使用外层文件夹名作为 Mod 名称。",
+    "【优化】新版本提醒显示最近三次更新的内容，按版本分开列出。",
+    "【优化】在分类中搜索时，其他分类的匹配结果直接显示在当前结果下方。",
+    "【修复】Mod 所在的外层文件夹名以「.」开头时无法启用（常见于从其他管理器迁移的 Mod）。",
+    "【优化】在分类中搜索时，提示其他分类中的匹配结果。",
+    "【优化】搜索记录改为浅色标签样式，新增「全部清空」。",
+    "【优化】进游戏后不再自动弹出出错提示，出错的 Mod 仍在卡片上标记「上次出错」。",
+    "【新增】游戏 Mods 文件夹中名为「%Test%」的文件夹，其中的 Mod 不被管理器识别，游戏照常加载。",
+    "【优化】「识别大型 Mod」窗口简化：分类文件夹点击进入，大型 Mod 文件夹点击「识别」，不再列出单个 Mod。",
+    "【优化】「界面大小」新增 50%、75%，范围调整为 50%–175%。",
+    "【修复】作者在 Nexus 更新版本号但未修改 manifest 时，通过管理器更新后仍提示有更新。"
+  ],
+  "history": [
+    {
+      "version": "202612130758",
+      "changes": [
+        "【新增】「识别大型 Mod」支持搜索文件夹名，在整个 Mods 文件夹中查找。",
+        "【新增】「复制问题信息」：在「反馈」窗口或「设置 → 数据」中一键复制版本、出错的 Mod 和最近报错，便于反馈问题。",
+        "【优化】「识别大型 Mod」不再对只含一个 Mod 的文件夹显示「识别」；UniqueID 重复时列出具体文件夹。",
+        "【优化】「识别大型 Mod」合并非 Nexus Mod 时，使用外层文件夹名作为 Mod 名称。",
+        "【优化】新版本提醒显示最近三次更新的内容，按版本分开列出。"
+      ]
+    },
+    {
+      "version": "202612130405",
+      "changes": [
+        "【优化】在分类中搜索时，其他分类的匹配结果直接显示在当前结果下方。"
+      ]
+    },
+    {
+      "version": "202612130339",
+      "changes": [
+        "【修复】Mod 所在的外层文件夹名以「.」开头时无法启用（常见于从其他管理器迁移的 Mod）。",
+        "【优化】在分类中搜索时，提示其他分类中的匹配结果。",
+        "【优化】搜索记录改为浅色标签样式，新增「全部清空」。",
+        "【优化】进游戏后不再自动弹出出错提示，出错的 Mod 仍在卡片上标记「上次出错」。",
+        "【新增】游戏 Mods 文件夹中名为「%Test%」的文件夹，其中的 Mod 不被管理器识别，游戏照常加载。",
+        "【优化】「识别大型 Mod」窗口简化：分类文件夹点击进入，大型 Mod 文件夹点击「识别」，不再列出单个 Mod。",
+        "【优化】「界面大小」新增 50%、75%，范围调整为 50%–175%。",
+        "【修复】作者在 Nexus 更新版本号但未修改 manifest 时，通过管理器更新后仍提示有更新。"
+      ]
+    }
   ],
   "url": "",
   "note": "",
   "pkg": {
-    "size": 1143390,
-    "sha256": "cc8b8d4eee3fd00cab1845b8b30a29717713a05efd6695cfbc69b32213700a2e",
+    "size": 1146277,
+    "sha256": "343caebf05583d43a2dc63a08b6d8398af55a235dac408055bbd70eb7a1f8b3d",
     "urls": [
-      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612130405.zip",
-      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130405.zip",
-      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612130405.zip",
-      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130405.zip",
-      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612130405.zip"
+      "https://gitee.com/formoonnnn/xinglu-mod-manager/raw/master/update-202612130758.zip",
+      "https://cdn.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130758.zip",
+      "https://raw.githubusercontent.com/4Moonnnn/xinglu-mod-manager/main/update-202612130758.zip",
+      "https://fastly.jsdelivr.net/gh/4Moonnnn/xinglu-mod-manager@main/update-202612130758.zip",
+      "https://github.com/4Moonnnn/xinglu-mod-manager/raw/main/update-202612130758.zip"
     ]
   }
 }
